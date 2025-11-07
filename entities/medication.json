@@ -1,0 +1,42 @@
+{
+  "name": "Medication",
+  "type": "object",
+  "properties": {
+    "medication_name": {
+      "type": "string",
+      "description": "Name of the medication"
+    },
+    "dosage": {
+      "type": "string",
+      "description": "Dosage information"
+    },
+    "frequency": {
+      "type": "string",
+      "description": "How often to take (e.g., twice daily)"
+    },
+    "time_of_day": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Times to take medication (e.g., 08:00, 20:00)"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Special instructions"
+    }
+  },
+  "required": [
+    "medication_name",
+    "dosage",
+    "frequency"
+  ]
+}

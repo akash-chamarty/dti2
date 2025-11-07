@@ -1,0 +1,48 @@
+{
+  "name": "SocialEvent",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Event title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Event description"
+    },
+    "event_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Date and time of event"
+    },
+    "location": {
+      "type": "string",
+      "description": "Event location"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "virtual",
+        "in-person",
+        "hybrid"
+      ],
+      "default": "in-person"
+    },
+    "max_participants": {
+      "type": "number",
+      "description": "Maximum number of participants"
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of participant emails"
+    }
+  },
+  "required": [
+    "title",
+    "event_date",
+    "location"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Appointment",
+  "type": "object",
+  "properties": {
+    "doctor_name": {
+      "type": "string",
+      "description": "Name of the doctor"
+    },
+    "specialty": {
+      "type": "string",
+      "description": "Doctor's specialty"
+    },
+    "appointment_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Date and time of appointment"
+    },
+    "location": {
+      "type": "string",
+      "description": "Clinic or hospital location"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "scheduled",
+        "completed",
+        "cancelled"
+      ],
+      "default": "scheduled"
+    }
+  },
+  "required": [
+    "doctor_name",
+    "appointment_date"
+  ]
+}

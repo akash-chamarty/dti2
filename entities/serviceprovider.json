@@ -1,0 +1,45 @@
+{
+  "name": "ServiceProvider",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Service provider name"
+    },
+    "service_type": {
+      "type": "string",
+      "enum": [
+        "electrician",
+        "plumber",
+        "cleaner",
+        "carpenter",
+        "gardener"
+      ],
+      "description": "Type of service"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Contact phone number"
+    },
+    "rating": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Service rating"
+    },
+    "verified": {
+      "type": "boolean",
+      "default": true,
+      "description": "Verified provider"
+    },
+    "availability": {
+      "type": "string",
+      "description": "Availability information"
+    }
+  },
+  "required": [
+    "name",
+    "service_type",
+    "phone"
+  ]
+}

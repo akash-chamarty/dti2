@@ -1,0 +1,55 @@
+{
+  "name": "Tutorial",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Tutorial title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Tutorial description"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "smartphone",
+        "internet",
+        "social_media",
+        "banking",
+        "safety",
+        "communication"
+      ],
+      "description": "Tutorial category"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "default": "beginner"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Tutorial duration in minutes"
+    },
+    "video_url": {
+      "type": "string",
+      "description": "URL to video tutorial"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Step-by-step instructions"
+    }
+  },
+  "required": [
+    "title",
+    "category",
+    "difficulty"
+  ]
+}
